@@ -18,6 +18,14 @@ import kotlinx.coroutines.suspendCancellableCoroutine
 import kotlin.coroutines.resume
 
 /**
+ * Contract for executing validated agent actions on the active screen.
+ */
+interface ActionExecutor {
+    suspend fun execute(action: AgentAction, snapshot: ScreenSnapshot): Result<String>
+    fun cancelActiveGesture()
+}
+
+/**
  * Executes validated actions via AccessibilityService:
  * open_app, tap, type_text (password-blocked), scroll, highlight ("দেখিয়ে দাও").
  */
