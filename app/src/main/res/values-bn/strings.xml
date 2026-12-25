@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BeraFall</string>
+    <string name="developer_credit">Developed by ANKAN BERA</string>
+    <string name="organization_credit">ANKAN CORPORATION</string>
+    <string name="footer_credit">Developed by ANKAN BERA | ANKAN CORPORATION</string>
+    <string name="accessibility_service_label">BeraFall অ্যাসিস্ট্যান্ট</string>
+    <string name="accessibility_service_description">BeraFall-কে আপনার নির্দেশে স্ক্রিন দেখতে, Hybrid/Vision মোডে দরকার হলে স্ক্রিনশট নিতে, ড্র্যাগেবল ওভারলে, পয়েন্টার ও হাইলাইট দেখাতে এবং কাজ করতে দেয়। সবকিছু ফোনের ভেতরেই চলে; পাসওয়ার্ড, OTP, CAPTCHA ও UPI/ব্যাংকিং অ্যাপ ব্লক করা থাকে।</string>
+    <string name="listening_status">Listening...</string>
+    <string name="stop_action">থামাও</string>
+    <string name="cancel_action">বাতিল</string>
+    <string name="confirm_action">নিশ্চিত করো</string>
+    <string name="user_handover_message">ভাই, এটা তুমি নিজে করো, আমি করবো না।</string>
+    <string name="wake_notification_channel">Wake Word লিসেনার</string>
+    <string name="wake_notification_title">BeraFall Wake Word-এর জন্য শুনছে</string>
+    <string name="wake_notification_text">শুধু ফোনের ভেতরেই VAD চলছে। Wake Word ছাড়া কোনো কথা সেভ হয় না।</string>
+</resources>

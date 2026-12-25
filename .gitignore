@@ -1,0 +1,33 @@
+# Gradle / Android build outputs
+.gradle/
+build/
+app/build/
+app/.cxx/
+local.properties
+*.iml
+.idea/
+captures/
+.externalNativeBuild/
+
+# Keystores & secrets (never commit)
+*.jks
+*.keystore
+signing.properties
+
+# Large local ML weights & audio models
+*.gguf
+*.ggml
+*.onnx
+*.bin
+*.pt
+*.pth
+*.safetensors
+app/src/main/assets/models/*.gguf
+app/src/main/assets/vad/*.onnx
+
+# Native submodule builds
+app/src/main/cpp/third_party/
+
+# OS files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BeraFall</string>
+    <string name="developer_credit">Developed by ANKAN BERA</string>
+    <string name="organization_credit">ANKAN CORPORATION</string>
+    <string name="footer_credit">Developed by ANKAN BERA | ANKAN CORPORATION</string>
+    <string name="accessibility_service_label">BeraFall Assistant</string>
+    <string name="accessibility_service_description">Lets BeraFall read screen controls, take on-demand screenshots in Hybrid/Vision mode, show its draggable overlay bubble, pointer and highlight circle, and run actions you ask for. Everything stays on this device; passwords, OTPs, CAPTCHAs, and UPI/banking apps are blocked.</string>
+    <string name="listening_status">Listening…</string>
+    <string name="stop_action">Stop</string>
+    <string name="cancel_action">Cancel</string>
+    <string name="confirm_action">Confirm</string>
+    <string name="user_handover_message">ভাই, এটা তুমি নিজে করো, আমি করবো না।</string>
+    <string name="wake_notification_channel">Wake Word Listener</string>
+    <string name="wake_notification_title">BeraFall is listening for wake word</string>
+    <string name="wake_notification_text">On-device VAD active. Non-wake audio is discarded immediately.</string>
+</resources>
